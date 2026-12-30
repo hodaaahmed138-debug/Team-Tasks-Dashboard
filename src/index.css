@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #0f6b57;
+  --color-ink: #17211e;
+  --color-line: #dce3e0;
+  --color-page: #f4f7f6;
+  --color-danger: #b3261e;
+  --color-muted: #66716d;
+  --font-sans: "IBM Plex Sans", system-ui, sans-serif;
+}
+
+body {
+    @apply min-w-80 bg-page text-ink;
+}
+@utility card {
+  @apply rounded-lg border border-line bg-white;
+}
+@utility wrap {
+  @apply mx-auto w-full max-w-250 px-4 sm:px-6;
+}
+
+@media (min-width: 1024px) {
+  html {
+    font-size: 18px;
+  }
+}
+a:focus-visible,
+button:focus-visible {
+  @apply outline-2 outline-offset-4 outline-primary;
+}
